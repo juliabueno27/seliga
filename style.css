@@ -17,7 +17,7 @@ h1 {
 }
 
 h2 {
-    color: #7B2CBF;
+    color: rgb(123, 44, 191);
 }
 
 p {
@@ -33,4 +33,8 @@ footer {
     background-color: #9370DB;
     color: white;
     padding: 15px;
+}
+/* Cores usando RGB */
+h2 {
+    color: rgb(123, 44, 191);
 }
